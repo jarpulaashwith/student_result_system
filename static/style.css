@@ -1,0 +1,8 @@
+
+body { font-family: Arial, sans-serif; background:#f7f7f9; color:#222; }
+.container { max-width:900px; margin:30px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
+table { width:100%; border-collapse:collapse; margin-top:12px; }
+th, td { padding:8px 10px; border-bottom:1px solid #eee; text-align:left; }
+a { color:#2b6cb0; text-decoration:none; }
+a:hover { text-decoration:underline; }
+h1 { margin:0 0 6px 0; }

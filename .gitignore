@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+instance/
+*.db
+env/
+venv/
+.env
+.DS_Store
+.vscode/
+student_result_system.zip

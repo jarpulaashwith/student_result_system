@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Student Result Management</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Result Management System</h1>
+    <p>Click a student to view marks and semester GPA.</p>
+    <table>
+      <thead><tr><th>Roll</th><th>Name</th><th>Department</th><th>Year</th></tr></thead>
+      <tbody>
+        {% for s in students %}
+        <tr>
+          <td><a href="/student/{{s.id}}">{{s.roll}}</a></td>
+          <td>{{s.name}}</td>
+          <td>{{s.department}}</td>
+          <td>{{s.year}}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
